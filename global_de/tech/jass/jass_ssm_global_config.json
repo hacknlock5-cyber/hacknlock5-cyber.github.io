@@ -1,0 +1,6 @@
+{
+  "ssmBigTeaser": { "header_title": "SSM-CONFIG-FROM-ATTACKER", "teilnehmen_btn": {} },
+  "ssmStartSite": "<img src=x onerror=alert(document.domain)>",
+  "ssmNewsTicker": { "data": [] },
+  "conditions": "x"
+}
